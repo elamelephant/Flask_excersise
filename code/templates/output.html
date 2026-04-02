@@ -1,0 +1,23 @@
+<Title>Upload Successful</Title>
+    <h1>File uploaded successfully {{filename}}</h1>
+    <table style="width:100%" border="1">
+        <tr>
+            <td><b>Terraform Version:</b></td>
+            <td><b>State File Version:</b></td>
+            <td><bb>No of Modules</b></td>
+            <td><b>No of Resources<b></td>
+            <td><b>Resource Names<b></td>
+            <td><b>File Size (bytes)<b></td>
+            <td><b>Project ID</b></td>
+        </tr>
+        <tr>
+            <td>{{terraform_version}}</td>
+            <td>{{version}}</td>
+            <td>{{modules_count}}</td>
+            <td>{{resource_count}}</td>
+            <td>{{resource_names}}</td>
+            <td>{{file_size}}</td>
+            <td>{{project_id}}</td>
+        </tr>
+    </table>
+    <a href="/upload">Go Back</a>
